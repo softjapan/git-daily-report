@@ -17,7 +17,7 @@ Claude Code用のカスタムスキル - Gitの今日のコミット履歴から
 
 1. このリポジトリをクローン:
 ```bash
-git clone https://github.com/YOUR_USERNAME/git-daily-report.git
+git clone https://github.com/softjapan/git-daily-report.git
 ```
 
 2. Claude Codeのスキルディレクトリに配置:
